@@ -1,1 +1,0 @@
-![Game screenshot](C:\Users\Adrian\Desktop\Obrazki\Memoscreenshot)
